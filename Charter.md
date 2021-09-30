@@ -13,11 +13,11 @@
  - We will use SCRUM method to hold each other to accountable.
 
  Communication Methods:
-> We will hold meetings in person, twice a week. Tuesday and Thursday at 10 a.m.
-> We will be in touch with each other through Discord to ensure everyone can make it to planned meetings.
-> We will communicate project and design decisions through Discord and team meetings.
-> We will assign tasks based on assignments for the week and team roles.
-> When conflicts arise we will talk it out person to person. If that does not work we will take the problems to the group. 
+- We will hold meetings in person, twice a week. Tuesday and Thursday at 10 a.m.
+- We will be in touch with each other through Discord to ensure everyone can make it to planned meetings.
+- We will communicate project and design decisions through Discord and team meetings.
+- We will assign tasks based on assignments for the week and team roles.
+- When conflicts arise we will talk it out person to person. If that does not work we will take the problems to the group. 
 
 
 
