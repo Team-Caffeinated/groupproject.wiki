@@ -1,6 +1,6 @@
-* Project Summary: We will create a program to run the game Acquire. 
+ Project Summary: We will create a program to run the game Acquire. 
 
-* Roles:
+ Roles:
  - Team Leader - Joel
  - Git - Braxton
  - Design - Sina
@@ -12,7 +12,7 @@
  - Build - Joel
  - We will use SCRUM method to hold each other to accountable.
 
-* Communication Methods:
+ Communication Methods:
 > We will hold meetings in person, twice a week. Tuesday and Thursday at 10 a.m.
 > We will be in touch with each other through Discord to ensure everyone can make it to planned meetings.
 > We will communicate project and design decisions through Discord and team meetings.
