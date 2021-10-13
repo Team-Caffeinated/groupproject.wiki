@@ -1,6 +1,6 @@
-#Acceptance Tests
+# Acceptance Tests
 
-##Starting Game Acceptance Tests
+## Starting Game Acceptance Tests  
 -GIVEN: Players start  
 -WHEN: Players 1 and 2 draw a tile  
 -AND: Players 1 and 2 each place a tile  
@@ -13,7 +13,7 @@
 -AND: Player 2’s tile is closest to block 1A  
 -THEN: Player 1 goes first  
 
-##Player turn  
+## Player turn  
 -GIVEN: Player Starts Turn  
 -WHEN: Player Puts down a tile  
 -AND: Player wants to buy one stock  
@@ -37,7 +37,7 @@
 -AND: Player wants to buy no stocks  
 -THEN: System requests player draw tile  
 
-##Founding a corporation  
+## Founding a corporation  
 -GIVEN: Tile is placed  
 -WHEN: Tile is placed next to another, single tile  
 -AND: Player chooses corporation, Sackson  
@@ -80,7 +80,7 @@
 -THEN: Set tiles to Worldwide Corporation  
 -AND: System give player stock of Worldwide  
 
--Expanding corporations  
+## Expanding corporations  
 -GIVEN: Tile is placed  
 -WHEN: Tile is placed next to Tower tile  
 -THEN: Tower grows larger by one  
@@ -93,7 +93,7 @@
 -WHEN: Tile is placed next to American tile  
 -THEN: American grows larger by one  
 
-##Merging Corporations  
+## Merging Corporations  
 -GIVEN: Tile is placed  
 -WHEN: Tile is placed next to Continental and Tower  
 -AND: Tower has more tiles  
@@ -112,7 +112,7 @@
 -AND: Tower and Continental both have 11 tiles  
 -THEN: Tile is removed from the board  
 
-##Buy Stocks  
+## Buy Stocks  
 -GIVEN: Player just placed a tile  
 -WHEN: Player wants to buy Continental Stock  
 -THEN: System handles transaction and player receives Continental stock  
@@ -121,7 +121,7 @@
 -WHEN: Player wants to buy Tower Stock  
 -THEN: System handles transaction and player receives Tower stock  
 
-##Bonus  
+## Bonus  
 -GIVEN: Continental is absorbed  
 -WHEN: Stock Market draws a tile  
 -AND: Player 1 has more stocks than the number on Stock Market’s tile  
@@ -147,7 +147,7 @@
 -THEN: Majority bonus money goes to player 1  
 -AND: Minority bonus money goes to player 2  
 
-##Ending Game  
+## Ending Game  
 -GIVEN: Continental reaches 41 tiles  
 -WHEN: Players get bonuses for their holdings  
 -AND: Players sell their stocks  
