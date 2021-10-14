@@ -11,7 +11,7 @@
 -WHEN: Players 1 and 2 draw a tile  
 -AND: Players 1 and 2 each place a tile  
 -AND: Player 2’s tile is closest to block 1A  
--THEN: Player 1 goes first  
+-THEN: Player 2 goes first  
 
 ## Player turn  
 -GIVEN: Player Starts Turn  
