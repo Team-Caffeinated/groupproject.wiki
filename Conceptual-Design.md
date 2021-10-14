@@ -1,1 +1,1 @@
-![programming dog](https://giphy.com/gifs/dog-shiba-inu-typing-mCRJDo24UvJMA)
+![programming dog](https://giphy.com/gifs/dog-shiba-inu-typing-mCRJDo24UvJMA.gif)
