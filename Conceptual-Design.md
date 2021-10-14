@@ -1,1 +1,1 @@
-![programming dog](https://giphy.com/gifs/dog-shiba-inu-typing-mCRJDo24UvJMA.gif)
+![programming dog](https://cdn.britannica.com/s:225x225/77/170477-050-1C747EE3/Laptop-computer.jpg)
