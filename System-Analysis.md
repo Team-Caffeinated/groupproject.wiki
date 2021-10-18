@@ -8,7 +8,7 @@ Starting game use case
 |                                | System informs players who is first and prompts that player to draw a tile |
 | Player draws tile              |                                                                            |
 
-![Starting game](https://imgur.com/0IQQlmv)
+![Starting game](https://imgur.com/a/UheMfx2)
 
 Player turn
 | Actions performed by the actor | Responses from the system        |
