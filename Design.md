@@ -1,5 +1,5 @@
 # Sequence Diagram 
-![alt text](https://lucid.app/publicSegments/view/330dfd23-4ce0-42fa-97e5-205ca5883306/image.png "Sequence Diagram")
+![alt text](https://lucid.app/publicSegments/view/bc634f51-e8dd-4151-b372-5200c77c00d4/image.png "Class Diagram")
 
 # Board UI
 ![](https://i.imgur.com/L33sNyI.png)
