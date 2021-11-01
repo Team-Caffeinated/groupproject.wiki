@@ -4,8 +4,8 @@
 # Implementation Class Diagram
 ![alt text](https://lucid.app/publicSegments/view/bc634f51-e8dd-4151-b372-5200c77c00d4/image.png "Class Diagram")
 
-#Design Patterns
-Consider Principles: 
+# Design Patterns
+## Consider Principles: 
 These are the most possible principles that we believe are going to be used in our pattern although other principles may be used more or less.  
 * SRP (Single Responsibility Principle)
 * OCP (The Open-Closed Principle)
@@ -15,7 +15,7 @@ These are the most possible principles that we believe are going to be used in o
 * HC (High Cohesion)
 * SoP (Separation of Concerns)
 
-Consider Patterns: 
+## Consider Patterns: 
 Out of three elementary patterns that we've been taught, Iterator Pattern will most likely be used.
 
 # UI Design
