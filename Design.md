@@ -6,7 +6,7 @@
 
 # Design Patterns
 ## Consider Principles: 
-These are the most possible principles that we believe are going to be used in our pattern although other principles may be used more or less.  
+These are the most likely principles that we believe to be used in our pattern, although other principles may be more or less used.  
 * SRP (Single Responsibility Principle)
 * OCP (The Open-Closed Principle)
 * ISP (Interface Segregation Principle) 
@@ -16,7 +16,8 @@ These are the most possible principles that we believe are going to be used in o
 * SoP (Separation of Concerns)
 
 ## Consider Patterns: 
-Out of three elementary patterns that we've been taught, Iterator Pattern will most likely be used.
+Out of three elementary patterns that we have learned, Iterator Pattern will most likely be used.
+* Iterator Pattern 
 
 # UI Design
 ## Board UI
