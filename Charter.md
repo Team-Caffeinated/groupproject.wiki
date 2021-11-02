@@ -7,8 +7,8 @@
  - Development - Sina
  - Testing - Braxton
  - Deployment - Joel
- - UI - Grant
- - Requirements - Grant
+ - UI - Sina
+ - Requirements - Braxton
  - Build - Joel
  - We will use SCRUM method to hold each other to accountable.
 
